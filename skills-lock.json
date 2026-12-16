@@ -1,0 +1,77 @@
+{
+  "skills": {
+    "a11y-debugging": {
+      "commit": "57eb74e3c917bbd9965a556230a962f35d92e49a",
+      "computedHash": "33fb461ea10c82386a187c6ee18baf99dd09b0edf2df4a91adf3649df2b27458",
+      "installMode": "copy",
+      "skillPath": "skills/a11y-debugging/SKILL.md",
+      "source": "ChromeDevTools/chrome-devtools-mcp",
+      "sourceType": "github"
+    },
+    "chrome-devtools": {
+      "commit": "57eb74e3c917bbd9965a556230a962f35d92e49a",
+      "computedHash": "3501290403e7d2902caf29ca0f4713ffe9dcd3f4dcf16201abb51cfb2c80b112",
+      "installMode": "copy",
+      "skillPath": "skills/chrome-devtools/SKILL.md",
+      "source": "ChromeDevTools/chrome-devtools-mcp",
+      "sourceType": "github"
+    },
+    "chrome-devtools-cli": {
+      "commit": "57eb74e3c917bbd9965a556230a962f35d92e49a",
+      "computedHash": "37c105409d86ea0e80fde89ff4be4c9b730751a960dfc4d2aebaacb07cd85ac5",
+      "installMode": "copy",
+      "skillPath": "skills/chrome-devtools-cli/SKILL.md",
+      "source": "ChromeDevTools/chrome-devtools-mcp",
+      "sourceType": "github"
+    },
+    "cookie-debugging": {
+      "commit": "57eb74e3c917bbd9965a556230a962f35d92e49a",
+      "computedHash": "764da47233e1ec9cdfa3152560b916d44a984be5d7a198aca18407e581b02c2e",
+      "installMode": "copy",
+      "skillPath": "skills/cookie-debugging/SKILL.md",
+      "source": "ChromeDevTools/chrome-devtools-mcp",
+      "sourceType": "github"
+    },
+    "debug-optimize-lcp": {
+      "commit": "57eb74e3c917bbd9965a556230a962f35d92e49a",
+      "computedHash": "850ce45e222bbb43d6be48c1eb65c494681047b2dcb19c119a9d6d50ab311c55",
+      "installMode": "copy",
+      "skillPath": "skills/debug-optimize-lcp/SKILL.md",
+      "source": "ChromeDevTools/chrome-devtools-mcp",
+      "sourceType": "github"
+    },
+    "inspect-in-devtools": {
+      "commit": "57eb74e3c917bbd9965a556230a962f35d92e49a",
+      "computedHash": "8d3773c7fc777617f6b1205540944226e376f36d9c9f15dbacd506f7f633b291",
+      "installMode": "copy",
+      "skillPath": "skills/inspect-in-devtools/SKILL.md",
+      "source": "ChromeDevTools/chrome-devtools-mcp",
+      "sourceType": "github"
+    },
+    "memory-leak-debugging": {
+      "commit": "57eb74e3c917bbd9965a556230a962f35d92e49a",
+      "computedHash": "9de492427bd28a4fe20ef559a3758073ab92726e82d5226541497a1f95f3e707",
+      "installMode": "copy",
+      "skillPath": "skills/memory-leak-debugging/SKILL.md",
+      "source": "ChromeDevTools/chrome-devtools-mcp",
+      "sourceType": "github"
+    },
+    "modern-web-guidance": {
+      "commit": "f86bda736bdb4cf7391e097b74adb0c2c8b700d0",
+      "computedHash": "cea4e1fd92b904de76fde0c8509b57ee371872d132aedcf67ba343579371d5f9",
+      "installMode": "copy",
+      "skillPath": "skills/modern-web-guidance/SKILL.md",
+      "source": "GoogleChrome/modern-web-guidance",
+      "sourceType": "github"
+    },
+    "troubleshooting": {
+      "commit": "57eb74e3c917bbd9965a556230a962f35d92e49a",
+      "computedHash": "51aa7e74d189b7d428760156cec73822f2c31497225a67a6e3db1c8a8717f89d",
+      "installMode": "copy",
+      "skillPath": "skills/troubleshooting/SKILL.md",
+      "source": "ChromeDevTools/chrome-devtools-mcp",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
